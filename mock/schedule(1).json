@@ -1,0 +1,20 @@
+{
+  "status": "0",
+  "result": [
+    {
+      "scheduleId":"001",
+      "scheduleContent":"吃饭",
+      "scheduleTime":"10点"
+    },
+    {
+      "scheduleId":"001",
+      "scheduleContent":"吃饭",
+      "scheduleTime":"10点"
+    },
+    {
+      "scheduleId":"001",
+      "scheduleContent":"吃饭",
+      "scheduleTime":"10点"
+    }
+  ]
+}
