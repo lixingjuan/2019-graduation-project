@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "cookie-parser": "^1.4.4",
+    "ejs": "^2.6.1"
+  },
+  "devDependencies": {
+    "cookie-parser": "^1.4.4"
+  }
+}
